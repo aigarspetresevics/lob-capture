@@ -1,0 +1,27 @@
+yaml_text = """
+project_name:  lob-demo
+symbols:       ["BTCUSDT"]
+
+capture:
+
+  depth_endpoint:     "wss://stream.binance.com/ws/{sym_lower}@depth@100ms"
+  trade_endpoint:     "wss://stream.binance.com/ws/{sym_lower}@trade"
+  snapshot_endpoint:  "https://api.binance.com/api/v3/depth?symbol={sym}&limit={limit}"
+
+  fut_depth_endpoint:     "wss://fstream.binance.com/ws/{sym_lower}@depth@100ms"
+  fut_trade_endpoint:     "wss://fstream.binance.com/ws/{sym_lower}@trade"
+  fut_snapshot_endpoint:  "https://fapi.binance.com/fapi/v1/depth?symbol={sym}&limit={limit}"
+
+  
+  depth_limit:        5000
+  reconnect_delay:    3
+  raw_dir:            "./data/raw"
+
+bars:
+  intervals:          ["1s", "30s"]
+  bucket_usd:         50
+
+logging:
+  level: INFO
+"""
+pathlib.Path("config.yaml").write_text(yaml_text.strip())

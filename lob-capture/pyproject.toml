@@ -1,0 +1,15 @@
+# pyproject.toml
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lobflow"
+version = "0.1.0"
+description = "A toolkit for capturing and processing limit order book data."
+dependencies = [
+    "pandas",
+    "websockets",
+    "aiohttp",
+    "PyYAML"
+]
