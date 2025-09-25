@@ -1,0 +1,16 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+.venv/
+
+# Data files (never commit raw or processed data)
+data/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
